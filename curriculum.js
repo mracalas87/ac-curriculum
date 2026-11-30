@@ -17,6 +17,7 @@ window.YEARS = [
   { id: "year1", name: "Year 1", blurb: "Resources and platforms for Year 1." },
   { id: "year2", name: "Year 2", blurb: "Computing for Year 2: turtle programming, algorithms and sequences." },
   { id: "year4", name: "Year 4", blurb: "Computing for Year 4: repetition and loops with the turtle." },
+  { id: "year6", name: "Year 6", blurb: "Humanities for Year 6: the Battle of Marathon." },
   { id: "csed", name: "CSEd", blurb: "Computer Science Education Week, 7 to 11 December 2026." }
 ];
 
@@ -56,6 +57,15 @@ window.RESOURCES = [
     icon: "turtle",
     summary: "Make the turtle do more with fewer blocks. Learn repetition and loops by programming it through mazes.",
     url: "https://ac-turtle-loops-y4.vercel.app/"
+  },
+  {
+    year: "year6",
+    title: "Marathon Commander",
+    area: "Humanities",
+    colour: "#c2761f",
+    icon: "shield",
+    summary: "Lead the Athenians at the Battle of Marathon, 490 BC. Build an army, make your plans and stop the Persian invasion.",
+    url: "https://ac-marathon-commander.vercel.app/"
   },
   {
     year: "csed",
