@@ -18,7 +18,8 @@ window.YEARS = [
   { id: "year2", name: "Year 2", blurb: "Computing for Year 2: turtle programming, algorithms and sequences." },
   { id: "year4", name: "Year 4", blurb: "Computing for Year 4: repetition and loops with the turtle." },
   { id: "year6", name: "Year 6", blurb: "Humanities for Year 6: the Battle of Marathon." },
-  { id: "csed", name: "CSEd", blurb: "Computer Science Education Week, 7 to 11 December 2026." }
+  { id: "csed", name: "CSEd", blurb: "Computer Science Education Week, 7 to 11 December 2026." },
+  { id: "xmas", name: "Xmas", blurb: "Christmas activities." }
 ];
 
 window.RESOURCES = [
@@ -75,5 +76,14 @@ window.RESOURCES = [
     icon: "app",
     summary: "Step inside the Open House and find out how computer science is part of your day. Solve the puzzles in each room to switch the lights back on.",
     url: "https://ac-open-house.vercel.app/"
+  },
+  {
+    year: "xmas",
+    title: "Year 5 Christmas Wishes",
+    area: "Christmas",
+    colour: "#c8102e",
+    icon: "sparkle",
+    summary: "A festive Christmas greeting with falling snow and two snowflake-making activities to scan and try.",
+    url: "https://ac-year5-christmas.vercel.app/"
   }
 ];
