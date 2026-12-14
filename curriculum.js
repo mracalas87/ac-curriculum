@@ -83,7 +83,7 @@ window.RESOURCES = [
     area: "Christmas",
     colour: "#c8102e",
     icon: "sparkle",
-    summary: "Four Christmas activities: a wish tag, paper snowflakes, a picture code breaker and holidays around the world.",
+    summary: "Five Christmas activities: a wish tag, paper snowflakes, a code breaker, holidays around the world and pixel art.",
     url: "https://ac-year5-christmas.vercel.app/"
   }
 ];
